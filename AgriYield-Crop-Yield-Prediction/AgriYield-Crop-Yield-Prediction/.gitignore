@@ -1,0 +1,12 @@
+__pycache__/
+.ipynb_checkpoints/
+.venv/
+.env
+# data and models are not committed (the raw file is ~93 MB); download the data and re-run to recreate them
+data/raw_data/*
+data/processed_data/*
+!data/raw_data/.gitkeep
+!data/processed_data/.gitkeep
+models/
+.DS_Store
+Thumbs.db
